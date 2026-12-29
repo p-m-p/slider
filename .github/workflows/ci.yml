@@ -55,7 +55,7 @@ jobs:
       # Regular release for main branch
       - name: Create release PR or publish
         if: github.ref == 'refs/heads/main'
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           publish-script: pnpm run release
           commit-message: 'chore: version packages'
